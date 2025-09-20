@@ -1,0 +1,43 @@
+<ion-content [fullscreen]="true">
+  <div class="header">
+    <h1>Pembayaran</h1>
+  </div>
+  <div class="responsive-card">
+    <ion-list lines="none">
+      <h2>Pilih metode pembayaran</h2>
+      <ion-item button (click)="toggleTutorial('tutorialDana')">
+        <img class="dana" src="assets/Dana_Logo.png" alt="Dana" />
+      </ion-item>
+      <div *ngIf="showTutorialDana" class="tutorial">
+        <h2>Tutorial Pembayaran dengan Dana</h2>
+        <li>1. Buka aplikasi Dana.</li>
+        <li>2. Pilih menu “Kirim” pada halaman utama aplikasi DANA.</li>
+        <li>3. Klik sub-menu “Rekening Bank”.</li>
+        <li>4. Pilih nama bank tujuan transfer.</li>
+        <li>5. Masukkan nomor rekening tujuan.</li>
+        <li>6. Isi nominal yang ingin ditransfer.</li>
+        <li>7. Cek kembali nomor rekening bank.</li>
+        <li>8. Masukkan PIN DANA.</li>
+      </div>
+
+      <ion-item button (click)="toggleTutorial('tutorialGopay')">
+        <img class="gopay" src="assets/Gopay.png" alt="Gopay" />
+      </ion-item>
+      <div *ngIf="showTutorialGopay" class="tutorial">
+        <h2>Tutorial Pembayaran dengan Gopay</h2>
+        <li>1. Buka aplikasi Gopay.</li>
+        <li>
+          2. Pilih atau cari jenis layanan yang ingin kamu bayarkan atau kamu
+          juga dapat langsung klik di sini.
+        </li>
+        <li>3. Masukkan nomor ID Pelanggan.</li>
+        <li>4. Jumlah tagihan yang harus kamu bayar akan muncul di layar.</li>
+        <li>5. Klik tombol 'Bayar Sekarang'.</li>
+        <li>
+          6. Pindai sidik jari/wajah atau masukkan PIN GoPay dan pembayaran
+          berhasil diproses.
+        </li>
+      </div>
+    </ion-list>
+  </div>
+</ion-content>

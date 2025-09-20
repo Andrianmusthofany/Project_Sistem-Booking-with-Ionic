@@ -1,0 +1,17 @@
+<ion-content [fullscreen]="true">
+  <ion-card *ngif="InvoiceDetails">
+    <div class="header">
+      <h1>Riwayat pesanan</h1>
+    </div>
+
+    <ion-card-content>
+      <p><strong>Motor:</strong> {{ invoiceDetails.bike }}</p>
+      <p>
+        <strong>Tanggal Pengambilan:</strong> {{ invoiceDetails.pickupDate }}
+      </p>
+      <p>
+        <strong>Tanggal Pengembalian:</strong> {{ invoiceDetails.returnDate }}
+      </p>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

@@ -1,0 +1,73 @@
+<ion-content class="ion-padding">
+  <div class="tittle">
+    <h1>Account</h1>
+  </div>
+
+  <!-- my profile -->
+  <!-- #Buat agar ini muncul pada saat login -->
+  <div class="profile">
+    <img
+      src="https://ionicframework.com/docs/img/demos/thumbnail.svg"
+      alt="profile-picture"
+    />
+    <ion-item lines="none" class="item">
+      <div class="text">
+        <h1>Nama user</h1>
+        <h2>nomor hp</h2>
+      </div>
+      <span routerLink="/my-profile2" class="edit-profile">Edit profile</span>
+    </ion-item>
+  </div>
+
+  <!-- my profile end -->
+
+  <!-- <ion-card class="responsive-card">
+    <div class="card-content">
+      <ion-icon
+        class="icon"
+        slot="start"
+        name="gift-outline"
+        size="medium"
+      ></ion-icon>
+      <div class="card-text">
+        <h2>Masuk untuk mendapatkan hadiah</h2>
+        <p>Akses semua fitur, nikmati kenyamanannya!</p>
+      </div>
+      <ion-button
+        class="button-masuk"
+        fill="clear"
+        expand="block"
+        size="medium"
+        routerLink="/login"
+        >Masuk</ion-button
+      >
+    </div>
+  </ion-card> -->
+
+  <div class="menu-settings">
+    <h3>Settings</h3>
+  </div>
+  <ion-item button detail="true" routerLink="/security">
+    <ion-icon
+      color="medium"
+      slot="start"
+      name="lock-closed"
+      size="small"
+    ></ion-icon>
+    <ion-label>Security</ion-label>
+  </ion-item>
+  <ion-item button detail="true" routerLink="/help-center">
+    <ion-icon
+      color="medium"
+      slot="start"
+      name="headset"
+      size="small"
+    ></ion-icon>
+    <ion-label>Help Center</ion-label>
+  </ion-item>
+  <div class="version">
+    <h3>app version 1.1</h3>
+  </div>
+</ion-content>
+
+<!-- footer here -->

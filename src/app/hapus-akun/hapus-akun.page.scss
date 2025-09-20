@@ -1,0 +1,62 @@
+.tittle {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.tittle h1 {
+  font-size: 15px;
+  font-weight: bold;
+  color: #010101;
+}
+
+.container {
+  padding: 10px;
+}
+.img-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.img-container img {
+  height: 200px;
+  width: auto;
+  margin-bottom: 20px;
+  max-width: 100%;
+}
+.container h1 {
+  font-size: 15px;
+}
+
+.warning h1 {
+  margin-top: 20px;
+}
+
+.list-warning {
+  margin-top: 30px;
+}
+
+.list-warning li {
+  text-align: justify;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.agreement-section {
+  margin-top: 20px;
+}
+.agreement-section ion-label {
+  font-size: 13px;
+}
+ion-checkbox {
+  --border-color: 2px solid #fff;
+  --checkbox-background-checked: #00b4ab; /* Warna ketika checkbox dicentang */
+}
+
+ion-button {
+  --border-radius: 2px;
+  --background: #00b4ab; /* Warna latar belakang tombol */
+  --background-hover: #59ece5; /* Warna latar belakang tombol ketika hover */
+  --background-activated: #06b9b0; /* Warna latar belakang tombol ketika aktif */
+  --color: white; /* Warna teks tombol */
+}

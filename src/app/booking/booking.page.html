@@ -1,0 +1,74 @@
+<ion-content class="ion-padding">
+  <h1 class="title">Booking</h1>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Booking pesananmu</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-list lines="none">
+        <ion-item>
+          <ion-label>Motor</ion-label>
+          <ion-select
+            placeholder="Pilih motor"
+            [(ngModel)]="bookingDetails.bike"
+          >
+            <ion-select-option value="Vario 150">Vario 150</ion-select-option>
+            <ion-select-option value="PCX 160">PCX 160</ion-select-option>
+            <ion-select-option value="Nmax 155">Nmax 155</ion-select-option>
+          </ion-select>
+        </ion-item>
+      </ion-list>
+
+      <ion-item>
+        <ion-label>Tanggal pengambilan</ion-label>
+        <ion-datetime-button datetime="pickupDatetime"></ion-datetime-button>
+      </ion-item>
+      <ion-item>
+        <ion-label>Tanggal pengembalian</ion-label>
+        <ion-datetime-button datetime="returnDatetime"></ion-datetime-button>
+      </ion-item>
+
+      <ion-button expand="block" (click)="confirmBooking()"
+        >Konfirmasi Pesanan</ion-button
+      >
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card *ngIf="invoiceGenerated">
+    <ion-card-header>
+      <ion-card-title>Invoice</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <p><strong>Motor:</strong> {{ bookingDetails.bike }}</p>
+      <p>
+        <strong>Tanggal Pengambilan:</strong> {{ bookingDetails.pickupDate }}
+      </p>
+      <p>
+        <strong>Tanggal Pengembalian:</strong> {{ bookingDetails.returnDate }}
+      </p>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-datetime
+    id="pickupDatetime"
+    presentation="date-time"
+    [(ngModel)]="bookingDetails.pickupDate"
+    [formatOptions]="{
+      date: { weekday: 'short', month: 'long', day: '2-digit' },
+      time: { hour: '2-digit', minute: '2-digit' }
+    }"
+    [showDefaultButtons]="true"
+  ></ion-datetime>
+
+  <ion-datetime
+    id="returnDatetime"
+    presentation="date-time"
+    [(ngModel)]="bookingDetails.returnDate"
+    [formatOptions]="{
+      date: { weekday: 'short', month: 'long', day: '2-digit' },
+      time: { hour: '2-digit', minute: '2-digit' }
+    }"
+    [showDefaultButtons]="true"
+  ></ion-datetime>
+</ion-content>

@@ -1,0 +1,46 @@
+<ion-content [fullscreen]="true">
+  <div class="header">
+    <h1>Security</h1>
+  </div>
+
+  <!-- content here -->
+  <div class="container">
+    <div class="password">
+      <h1>Password</h1>
+    </div>
+    <div class="label-password">
+      <ion-item button detail="true" routerLink="/ubah-password">
+        <ion-icon
+          color="medium"
+          slot="start"
+          name="key-outline"
+          size="small"
+        ></ion-icon>
+        <ion-label>Ubah password</ion-label>
+      </ion-item>
+    </div>
+    <div class="account">
+      <h1>Account</h1>
+    </div>
+    <div class="label-account">
+      <ion-item button detail="true" routerLink="/hapus-akun">
+        <ion-icon
+          color="medium"
+          slot="start"
+          name="trash-outline"
+          size="small"
+        ></ion-icon>
+        <ion-label>Hapus Akun</ion-label>
+      </ion-item>
+      <ion-item button detail="true" routerLink="/login">
+        <ion-icon
+          color="danger"
+          slot="start"
+          name="log-out-outline"
+          size="small"
+        ></ion-icon>
+        <ion-label>Logout</ion-label>
+      </ion-item>
+    </div>
+  </div>
+</ion-content>

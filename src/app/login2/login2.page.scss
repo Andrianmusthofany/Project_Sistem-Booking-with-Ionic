@@ -1,0 +1,37 @@
+.tittle {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.tittle h1 {
+  font-size: 15px;
+  font-weight: bold;
+  color: #010101;
+}
+.setup {
+  padding: 10px;
+}
+
+.setup h2 {
+  font-size: 15px;
+}
+
+.input-section {
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+ion-button {
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --background: #00b4ab;
+  --background-hover: #00b4ab;
+  --background-actived: #00b4ac;
+  --background-focused: #00b4ab;
+  --border-radius: 8px;
+}
+
+// ion-button:active {
+//   --background: #00b4ab;
+// }

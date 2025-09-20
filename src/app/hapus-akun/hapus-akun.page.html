@@ -1,0 +1,46 @@
+<ion-content class="ion-padding">
+  <div class="tittle">
+    <h1>Hapus akun</h1>
+  </div>
+
+  <!--Content here  -->
+  <div class="container">
+    <div class="img-container">
+      <img src="assets/Attention-sign.png" alt="attention" />
+    </div>
+    <h1>Apakah kamu yakin ingin menghapus akun?</h1>
+    <div class="warning">
+      <h1>Jika kamu menghapus akun:</h1>
+      <div class="list-warning">
+        <li>Kamu akan kehilangan seluruh data dan history pesanan mu.</li>
+        <li>Akunmu akan di hapus secara permanen.</li>
+        <li>
+          Beberapa data terkait transaksi yang mungkin ada di database motoran
+          aku di hapus sesuai dengan regulasi aplikasi.
+        </li>
+        <li>
+          Jika kamu berubah pikiran, kamu bisa membuat akun baru dengan email
+          dan nomor handphone yang sama. Akun baru tidak akan mendapatkan hadiah
+          dari pendaftaran.
+        </li>
+      </div>
+    </div>
+    <div class="agreement-section">
+      <ion-item lines="none">
+        <ion-checkbox
+          fill="ouline"
+          slot="start"
+          [(ngModel)]="isChecked"
+        ></ion-checkbox>
+        <ion-label>Saya setuju dan menerima segala konsekuensi.</ion-label>
+      </ion-item>
+      <ion-button
+        expand="full"
+        [disabled]="!isChecked"
+        (click)="submitAgreement()"
+      >
+        Submit
+      </ion-button>
+    </div>
+  </div>
+</ion-content>

@@ -1,0 +1,146 @@
+.tittle {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.tittle h1 {
+  font-size: 15px;
+  font-weight: bold;
+  color: #010101;
+}
+.profile {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+
+  img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 16px;
+  }
+
+  .item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex: 1;
+    padding: 0;
+    border: none;
+    width: 100%;
+    margin-top: 5px;
+
+    .text {
+      flex: 1;
+      h1,
+      h2 {
+        padding: 2px;
+        margin: 0;
+        font-size: 15px;
+      }
+    }
+
+    .edit-profile {
+      font-size: 12px;
+      align-self: flex-end;
+      margin-left: auto;
+      margin-top: 8px;
+      color: #00b4ab;
+      cursor: pointer;
+    }
+  }
+}
+
+.responsive-card {
+  height: 125px;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+.card-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: start;
+}
+
+.icon {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  color: #00b4ab;
+}
+
+.card-text {
+  flex: 1;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.card-text h2,
+p {
+  margin-top: 20px;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  word-wrap: break-word;
+  font-size: 13px;
+}
+
+.button-masuk {
+  font-size: 13px;
+  color: #fff;
+  background-color: #00b4ab;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+.menu-settings {
+  padding: 20px;
+}
+.menu-settings h3 {
+  font-size: 15px;
+}
+
+ion-item ion-label {
+  font-size: 15px;
+}
+
+.version {
+  margin-top: 20px;
+  padding: 20px;
+}
+.version h3 {
+  font-size: 12px;
+}
+
+// ion-content {
+//   .ion-padding {
+//     margin: 10px 0;
+//   }
+
+//   h3 {
+//     display: block;
+//     font-size: 13px;
+//     padding: 0.9rem;
+//     color: #010101;
+//   }
+//   h4 {
+//     display: block;
+//     position: relative;
+//     font-size: 12px;
+//     padding: 0.9rem;
+//     color: #010101;
+//   }
+//   ion-label {
+//     display: block;
+//     font-size: 0.82rem;
+//     max-width: calc(100% - 60px);
+//     overflow: hidden;
+//     text-overflow: ellipsis;
+//   }
+// }

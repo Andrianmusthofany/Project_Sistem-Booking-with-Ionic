@@ -1,0 +1,133 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+  padding-right: 5x;
+}
+
+.header-text {
+  text-align: left;
+  width: 100%;
+  padding-left: 25px;
+}
+.header-text h1 {
+  font-size: 1rem;
+  margin: 10px 0;
+}
+.header-text h3 {
+  font-size: 0.8rem;
+  margin: 10px 0;
+}
+.help-center {
+  margin-left: auto;
+  margin-right: 10px;
+}
+
+img {
+  vertical-align: middle;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  margin: 20px;
+  margin-bottom: 10px;
+}
+ion-content {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+ion-content a {
+  margin: 20px;
+  font-size: 0.9rem;
+  color: #00b4ab;
+}
+#form {
+  width: 100%;
+  margin: 10px 0;
+  margin-right: 10px;
+  padding: 10px;
+  max-width: 400px;
+  box-sizing: border-box;
+  border-color: #cccc;
+  background-color: transparent;
+}
+.custom-input {
+  --border-color: #ccc; /* Warna border */
+  --border-width: 1px; /* Lebar border */
+  --border-radius: 8px; /* Radius border */
+  --padding-start: 16px;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+#submitButton {
+  background-color: 0.5; /* Tombol transparan awal */
+}
+
+.custom-input input {
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(-- border-radius);
+  --placeholder-height: 10px;
+}
+
+.custom-input::part(input)::placeholder {
+  text-align: center; /* Menengahkan teks placeholder */
+}
+// ion-input {
+//   --border-width: 1px;
+//   --border-style: solid;
+//   --border-color: #cccc;
+//   --border-radius: 8px;
+//   --padding-start: 16px;
+// }
+// ion-input:focus-within {
+//   --border-color: #00b4ab;
+// }
+ion-content h3 {
+  font-size: 0.8rem;
+  margin: 10px 0;
+  padding: 10px;
+}
+ion-content h2 {
+  text-align: center;
+  font-size: 0.8rem;
+  margin: 10px 0;
+}
+
+ion-content span {
+  color: #00b4ab;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+ion-content ion-button {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 10px 0;
+  margin-right: 10px;
+  padding: 10px;
+  --background: #00b4ab;
+  --border-radius: 8px;
+}
+//   h1 {
+//     font-weight: 700;
+//     font-size: 26px;
+//     color: #010100;
+//     margin-bottom: 15%;
+//   }
+
+//   img {
+//     width: 125px;
+//     height: 125px;
+//     border-radius: 50%;
+//     border: 8px solid #ffffff;
+//   }
+// }

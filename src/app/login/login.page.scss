@@ -1,0 +1,102 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+  padding-right: 5x;
+}
+
+.header-text {
+  text-align: left;
+  width: 100%;
+  padding-left: 25px;
+}
+.header-text h1 {
+  font-size: 1rem;
+  margin: 10px 0;
+}
+.header-text h3 {
+  font-size: 0.8rem;
+  margin: 10px 0;
+}
+.help-center {
+  margin-left: auto;
+  margin-right: 10px;
+}
+
+img {
+  vertical-align: middle;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  margin: 20px;
+  margin-bottom: 10px;
+}
+ion-content {
+  display: flex;
+  align-items: center;
+}
+
+ion-content a {
+  padding: 20px;
+  font-size: 13px;
+  color: #00b4ab;
+  cursor: pointer;
+}
+
+// // #form {
+// //   width: 100%;
+// //   padding: 10px;
+// //   max-width: 100px;
+// //   box-sizing: border-box;
+// //   border-color: #cccc;
+// //   background-color: transparent;
+// //   ion-input {
+// //     margin-right: 10px;
+// //   }
+// }
+.custom-input {
+  --border-color: #ccc;
+  --border-width: 1px;
+  --border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.5);
+  margin-top: 6px;
+  --highlight-color-focused: #00b4ab;
+}
+#submitButton {
+  background-color: 0.5;
+}
+
+ion-content h3 {
+  font-size: 13px;
+  margin: 10px 0;
+  padding: 10px;
+}
+ion-content h2 {
+  text-align: center;
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+ion-content span {
+  color: #00b4ab;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+ion-content ion-button {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 10px 0;
+  margin-right: 10px;
+  padding: 10px;
+  --background: #00b4ab;
+  --border-radius: 8px;
+}

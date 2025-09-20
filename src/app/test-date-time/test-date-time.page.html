@@ -1,0 +1,55 @@
+<ion-content class="ion-padding">
+  <div class="tittle">
+    <h1>Test Date Time</h1>
+  </div>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Select Dates</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content class="card-content">
+      <div class="date-header">
+        <h1>Pickup Date</h1>
+      </div>
+      <div class="pickup-date">
+        <ion-icon name="calendar-outline"></ion-icon>
+        <ion-datetime
+          id="pickupDatetime"
+          presentation="date"
+          [(ngModel)]="pickupDate"
+          [min]="minDate"
+          [max]="maxDate"
+        ></ion-datetime>
+      </div>
+
+      <div class="date-header">
+        <h1>Return Date</h1>
+      </div>
+      <div class="pickup-date">
+        <ion-icon name="calendar-outline"></ion-icon>
+        <ion-datetime
+          id="returnDatetime"
+          presentation="date"
+          [(ngModel)]="returnDate"
+          [min]="pickupDate"
+          [max]="maxDate"
+        ></ion-datetime>
+      </div>
+
+      <ion-button id="submitButton" expand="block" (click)="confirmBooking()">
+        Confirm Booking
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card *ngIf="invoiceGenerated">
+    <ion-card-header>
+      <ion-card-title>Invoice</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <p><strong>Pickup Date:</strong> {{ formatDateTime(pickupDate) }}</p>
+      <p><strong>Return Date:</strong> {{ formatDateTime(returnDate) }}</p>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

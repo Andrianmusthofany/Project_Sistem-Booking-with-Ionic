@@ -1,0 +1,102 @@
+<ion-content class="ion-padding">
+  <form (ngSubmit)="register()">
+    <ion-input
+      [(ngModel)]="namaLengkap"
+      name="namaLengkap"
+      class="custom-input"
+      label="Nama Lengkap"
+      fill="outline"
+      label-placement="floating"
+      placeholder="Masukkan Nama Lengkap"
+    ></ion-input>
+    <br />
+    <ion-input
+      [(ngModel)]="nik"
+      name="nik"
+      class="custom-input"
+      label="NIK"
+      fill="outline"
+      label-placement="floating"
+      type="text"
+      placeholder="Masukkan NIK Anda"
+    ></ion-input>
+    <br />
+    <ion-textarea
+      [(ngModel)]="alamat"
+      name="alamat"
+      class="custom-input"
+      label="Alamat"
+      fill="outline"
+      label-placement="floating"
+      placeholder="Masukkan Alamat Lengkap"
+    ></ion-textarea>
+    <br />
+    <ion-input
+      [(ngModel)]="password"
+      name="password"
+      class="custom-input"
+      label="Password"
+      fill="outline"
+      label-placement="floating"
+      type="password"
+      placeholder="Ssst!"
+    ></ion-input>
+    <br />
+    <ion-input
+      [(ngModel)]="tanggalLahir"
+      name="tanggalLahir"
+      class="custom-input"
+      label="Tanggal Lahir"
+      fill="outline"
+      label-placement="floating"
+      type="date"
+      placeholder="Pilih Tanggal Lahir"
+    ></ion-input>
+    <br />
+    <ion-input
+      [(ngModel)]="nomorWhatsApp"
+      name="nomorWhatsApp"
+      class="custom-input"
+      label="Nomor WhatsApp"
+      fill="outline"
+      label-placement="floating"
+      type="tel"
+      pattern="\d*"
+      inputmode="numeric"
+      placeholder="Masukkan Nomor WhatsApp"
+    ></ion-input>
+    <br />
+    <ion-input
+      [(ngModel)]="email"
+      name="email"
+      class="custom-input"
+      label="Email"
+      fill="outline"
+      label-placement="floating"
+      type="email"
+      placeholder="Masukkan Email"
+    ></ion-input>
+    <br />
+    <ion-item class="custom-input">
+      <ion-label>Foto KTP</ion-label>
+      <input
+        type="file"
+        accept="image/*"
+        placeholder="Unggah Foto KTP"
+        (change)="onFileChange($event)"
+      />
+    </ion-item>
+    <br />
+    <ion-item class="custom-input">
+      <ion-checkbox slot="start"></ion-checkbox>
+      <ion-label
+        >Saya menyetujui <a href="#">syarat dan ketentuan</a></ion-label
+      >
+    </ion-item>
+    <br />
+    <ion-button type="submit" id="submitButton" expand="block"
+      >Daftar</ion-button
+    >
+    <h3>Sudah mempunyai akun ? <span routerLink="/login">Masuk!</span></h3>
+  </form>
+</ion-content>

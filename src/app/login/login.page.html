@@ -1,0 +1,62 @@
+<ion-header class="ion-no-border"> </ion-header>
+
+<div class="header">
+  <div class="header-content">
+    <img src="assets/logo.png" />
+    <ion-button
+      class="help-center"
+      shape="round"
+      color="dark"
+      size="small"
+      fill="clear"
+      routerLink="/help-center"
+    >
+      <ion-icon slot="start" name="headset-outline"></ion-icon>
+      Help
+    </ion-button>
+  </div>
+  <div class="header-text">
+    <h1>Selamat datang di Motoran</h1>
+    <h3>Masuk untuk memulai!</h3>
+  </div>
+</div>
+
+<!-- Content here... -->
+
+<ion-content>
+  <form (ngSubmit)="login()" #loginForm="ngForm">
+    <ion-input
+      class="custom-input"
+      label="Alamat email"
+      fill="outline"
+      label-placement="floating"
+      placeholder="Yourname@gmail.com"
+      [(ngModel)]="email"
+      name="email"
+      required
+    ></ion-input>
+    <br />
+    <ion-input
+      class="custom-input"
+      label="Password"
+      fill="outline"
+      label-placement="floating"
+      type="password"
+      placeholder="Ssst!"
+      [(ngModel)]="password"
+      name="password"
+      required
+    ></ion-input>
+    <a routerLink="/lupa-password">Lupa password?</a>
+    <ion-button id="submitButton" expand="block" type="submit"
+      >Masuk</ion-button
+    >
+  </form>
+  <div class="h2">
+    <h2>atau</h2>
+  </div>
+  <ion-button expand="block" routerLink="/login2"
+    >Masuk dengan No Handphone</ion-button
+  >
+  <h3>Belum mempunyai akun ? <span routerLink="/register">Daftar!</span></h3>
+</ion-content>

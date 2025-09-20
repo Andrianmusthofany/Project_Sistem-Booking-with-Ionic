@@ -1,0 +1,182 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+  padding-bottom: 50px;
+  background-color: #00b4ab;
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.tittle {
+  font-family: "Concert One", sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 20px;
+  border-bottom: 1px solid;
+}
+
+.thumbnail-content {
+  display: flex;
+  align-items: center;
+}
+
+.thumbnail {
+  margin-right: 20px;
+}
+
+.thumbnail img {
+  display: block;
+  width: 40px;
+  height: auto;
+  border-radius: 20px;
+}
+
+.greeting-text h2,
+h3 {
+  color: #fff;
+  margin: 0;
+  font-size: 16px;
+}
+.greeting-text h2 {
+  margin-right: 20px;
+}
+
+.responsive-card {
+  height: auto;
+  padding: 10px;
+  margin-top: -30px;
+  margin-bottom: -5px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.card-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: start;
+}
+
+.icon {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  color: #00b4ab;
+}
+
+.card-text {
+  flex: 1;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.card-text h2,
+p {
+  margin-top: 20px;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  word-wrap: break-word;
+  font-size: 13px;
+}
+
+.button-masuk {
+  font-size: 13px;
+  color: #fff;
+  background-color: #00b4ab;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+// ion-content {
+.responsive-card-icons {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.button-with-text h1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 19px;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.icon-1 {
+  margin: 2px;
+  height: 50px;
+  width: 50px;
+  box-sizing: border-box;
+  border: 2px solid #fff;
+  background-color: #00b4ab;
+  border-radius: 8px;
+}
+.icon-2 {
+  margin-top: 5%;
+  margin: 2px;
+  height: 50px;
+  width: 50px;
+  box-sizing: border-box;
+  border: 2px solid #fff;
+  background-color: #508a71;
+  border-radius: 8px;
+}
+.icon-3 {
+  margin-top: 5%;
+  margin: 2px;
+  margin-left: 10px;
+  height: 50px;
+  width: 50px;
+  box-sizing: border-box;
+  border: 2px solid #ffff;
+  background-color: #5974e5;
+  border-radius: 8px;
+}
+
+// content 3
+
+.tittle-rekomendasi {
+  margin-left: 20px;
+}
+.tittle-rekomendasi h1 {
+  font-size: 16px;
+}
+
+#carouselExampleSlidesOnly {
+  padding: 20px;
+}
+
+.carousel-item img {
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+// footer here
+ion-tabs {
+  ion-tab-bar {
+    background-color: #f8f9fa; /* Warna latar belakang tab bar */
+    z-index: 1;
+  }
+
+  ion-tab-button {
+    color: #666; /* Warna ikon dan teks tab */
+    z-index: 1;
+  }
+
+  ion-tab-button.ion-selected {
+    color: #3880ff; /* Warna saat tab dipilih */
+    z-index: 1;
+  }
+}
+
+// media queries

@@ -1,0 +1,67 @@
+.container {
+  background-color: #fff;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  .scale-up-center img {
+    width: 100%; /* Sesuaikan ukuran gambar */
+    max-width: 300px; /* Batasi ukuran maksimum gambar */
+    -webkit-animation: scale-up-center 0.4s ease-in both;
+    animation: scale-up-center 0.4s ease-in both;
+  }
+
+  img {
+    width: 250px;
+    height: auto;
+    margin-top: 0;
+  }
+
+  ion-spinner {
+    margin-top: 20px;
+    color: #00b4ab;
+    display: flex;
+    transform: perspective(2);
+  }
+}
+
+@keyframes scale-up-center {
+  0% {
+    transform: scale(0.5);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+// @keyframes img {
+//   0% {
+//     transform: scale(0.5);
+//   }
+//   100% {
+//     transform: scale(1);
+//   }
+// }
+
+@-webkit-keyframes img {
+  0% {
+    -webkit-transform: scale(0.5);
+    transform: scale(0.5);
+  }
+  100% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+@keyframes img {
+  0% {
+    -webkit-transform: scale(0.5);
+    transform: scale(0.5);
+  }
+  100% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}

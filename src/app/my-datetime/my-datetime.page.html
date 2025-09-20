@@ -1,0 +1,57 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>My DateTime</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-item>
+    <ion-label>Tanggal Pengambilan</ion-label>
+    <ion-datetime-button datetime="pickupDatetime"></ion-datetime-button>
+  </ion-item>
+  <ion-modal keepContentsMounted="true">
+    <ion-datetime
+      id="pickupDatetime"
+      presentation="date-time"
+      [(ngModel)]="pickupDate"
+      [formatOptions]="{
+        date: {
+          weekday: 'short',
+          month: 'long',
+          day: '2-digit'
+        },
+        time: {
+          hour: '2-digit',
+          minute: '2-digit'
+        }
+      }"
+      [showDefaultButtons]="true"
+    ></ion-datetime>
+  </ion-modal>
+
+  <ion-item>
+    <ion-label>Tanggal Pengembalian</ion-label>
+    <ion-datetime-button datetime="returnDatetime"></ion-datetime-button>
+  </ion-item>
+  <ion-modal keepContentsMounted="true">
+    <ion-datetime
+      id="returnDatetime"
+      presentation="date-time"
+      [(ngModel)]="returnDate"
+      [formatOptions]="{
+        date: {
+          weekday: 'short',
+          month: 'long',
+          day: '2-digit'
+        },
+        time: {
+          hour: '2-digit',
+          minute: '2-digit'
+        }
+      }"
+      [showDefaultButtons]="true"
+    ></ion-datetime>
+  </ion-modal>
+
+  <ion-button expand="block" (click)="logDates()">Log Dates</ion-button>
+</ion-content>

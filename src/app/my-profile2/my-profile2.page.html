@@ -1,0 +1,54 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button default-href="/my-profile"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Profile</ion-title>
+    <ion-buttons slot="end">
+      <h2
+        routerLink="/help-center"
+        style="margin-right: 10px; padding: 0; font-size: 18px"
+      >
+        Help
+      </h2>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div class="profile-header">
+    <ion-img
+      *ngIf="selectedImage"
+      [src]="selectedImage"
+      class="selected-image"
+    ></ion-img>
+    <div class="button">
+      <ion-button
+        (click)="fileInput.click()"
+        size="small
+      "
+        shape="round
+      "
+      >
+        <ion-icon slot="icon-only" name="camera"></ion-icon>
+      </ion-button>
+    </div>
+    <input
+      #fileInput
+      type="file"
+      (change)="onFileSelected($event)"
+      style="display: none"
+    />
+  </div>
+
+  <div class="profile-info">
+    <ion-label class="profile-name">Nama Lengkap</ion-label>
+    <h2>(nama)</h2>
+    <br />
+    <ion-label class="profile-phone">Nomor Telepon</ion-label>
+    <p>+6285156826806</p>
+    <br />
+    <ion-label class="profile-email">Email</ion-label>
+    <p>yourmail</p>
+  </div>
+</ion-content>

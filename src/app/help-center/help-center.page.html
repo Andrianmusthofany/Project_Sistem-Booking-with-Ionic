@@ -1,0 +1,31 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-title>Help Center</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<!-- content -->
+
+<ion-content [fullscreen]="true">
+  <div class="header">
+    <h1>Hai, ada yang bisa kami bantu?</h1>
+    <p>Ceritakan masalah kamu, kami siap membantu dan memberi solusi.</p>
+  </div>
+  <ion-button class="wa" expand="block" fill="outline" (click)="openWhatsApp()">
+    <ion-icon slot="start" name="call-outline"></ion-icon>Chat via WhatsAPP
+  </ion-button>
+  <ion-button class="email" expand="block" fill="outline" (click)="sendEmail()">
+    <ion-icon slot="start" name="mail-outline"></ion-icon>Kirim pesan
+    Email</ion-button
+  >
+</ion-content>
+
+<!-- footer -->
+
+<ion-footer>
+  <ion-toolbar class="toolbar-content">
+    <h1>Pelayanan Pengaduan Konsumen</h1>
+    <h2>PT. Motoran Karawang</h2>
+    <h3>Email : {{email}}</h3>
+  </ion-toolbar>
+</ion-footer>
